@@ -28,7 +28,7 @@ const COLORS = {
 };
 
 // p5.Color を取得（setup() 以降、p5 初期化後に呼び出すこと）
-function pColor(name) {
+function pColor(name, alph) {
     const c = COLORS[name];
-    return color(...c.rgb);
+    return color(...c.rgb, alph);
 }
